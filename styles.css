@@ -1,0 +1,36 @@
+.comic-relief-regular {
+  font-family: "Comic Relief", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.comic-relief-bold {
+  font-family: "Comic Relief", system-ui;
+  font-weight: 700;
+  font-style: normal;
+}
+
+body { background-image: url(background-comics-website.jpg);
+font-family: "comic relief",  system-ui;
+  font-weight: 40;
+  font-style: normal;
+  
+}
+
+header{color:white; 
+background-color: navy;
+width: 250px;}
+
+nav{float:left;
+  width: 160px;
+  padding: 10px;
+   color:azure;
+background-color: rgb(110, 110, 255);
+}
+
+main{ margin-left:auto;
+margin-right:auto;
+width: 50%;
+color:white;
+background-color:navy;
+}
